@@ -1,2 +1,1 @@
-- Resolve piracy warnings on Curseforge.
-
+Update to 26.4.

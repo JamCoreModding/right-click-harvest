@@ -300,7 +300,7 @@ public class RightClickHarvest {
             Block.popResource(world, pos, stack);
         });
 
-        state.spawnAfterBreak(world, pos, toolStack, true);
+        state.spawnAfterBreak(world, pos, toolStack, true, entity);
     }
 
     public static Identifier id(String path) {
